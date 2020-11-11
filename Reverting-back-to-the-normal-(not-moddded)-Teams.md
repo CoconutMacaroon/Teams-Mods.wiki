@@ -1,0 +1,1 @@
+Go into the tray (the Teams icon), right-click it, and click `Quit`. Then re-open Teams. Your changes will be gone. Note that this applies to changes to the HTML/JavaScript/CSS only (this is the only kind of change explained in this Repo), but if you modify the actual install, this (probably) won't work.
